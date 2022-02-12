@@ -1,9 +1,11 @@
 # Spec
-Purpose: To create schema in task-json-store that represents filters, their metadata, and filter properties on tasks.
+Purpose: To create schema in task-json-store that represents task type metadata. This would include target varbits, filters, filter metadata, and filter properties on tasks.
 
-## Proposed Filter Metadata JSON
-```JSON
+## Proposed Task Type Metadata JSON
+```JSONC
 {
+    "name": "League III: Shattered Relics",
+    "varbits": [ 123,456,789 ],
     "filters": [
         {
             "name": "Skill",
