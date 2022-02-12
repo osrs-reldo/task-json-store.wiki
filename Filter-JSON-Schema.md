@@ -1,4 +1,4 @@
-# Filter JSON Schema Specs
+# Spec
 Purpose: To create schema in task-json-store that represents filters, their metadata, and filter properties on tasks.
 
 ## Proposed Filter Metadata JSON
