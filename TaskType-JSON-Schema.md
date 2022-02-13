@@ -3,53 +3,47 @@ Purpose: To create schema in task-json-store that represent task type metadata a
 
 ## Proposed Task Type Metadata JSON
 ```JSONC
-{
+[
+  {
     "name": "League III: Shattered Relics",
-    "varbits": [ 123,456,789 ],
-    "common-filters": ["Skill"],
-    "unique-filters": [
-        {
-            "name": "Tier",
-            "type": "ordinal", // types TBD
-            "options": {} // additional properties pertaining to rendering the 'type' control
-            "values": [
-                {
-                    "name": "Easy",
-                    "spriteId": 1234,
-                    "value": 0 // can be whatever the plugin requires; i.e. skills could be the enum ordinal value, or text... tier will have to be text
-                },
-                {
-                    "name": "Medium",
-                    "spriteId": 1235,
-                    "value": 1
-                }
-            ]
-        }
-    ]
-}
+    "varbits": [123, 456, 789],
+    "filters": ["Skill", "Tier_League3"],
+    "enabled": true
+  }
+]
 ```
 
 ## Proposed Filter Metadata JSON
 ```JSONC
-{
-    "common-filters": [
-        {
-            "name": "Skill",
-            "type": "ordinal", // types TBD
-            "options": {} // additional properties pertaining to rendering the 'type' control
-            "values": [
-                {
-                    "name": "Attack",
-                    "spriteId": 1234,
-                    "value": 0 // can be whatever the plugin requires; i.e. skills could be the enum ordinal value, or text... tier will have to be text
-                },
-                {
-                    "name": "Strength",
-                    "spriteId": 1235,
-                    "value": 1
-                }
-            ]
-        }
+[
+  {
+    "name": "Skill",
+    "uiType": "ordinal", // types TBD
+    "options": {}, // additional properties pertaining to rendering the 'type' control
+    "values": [
+      {
+        "name": "Attack",
+        "spriteId": 1234,
+        "value": 0 // can be whatever the plugin requires; i.e. skills could be the enum ordinal value, or text... tier will have to be text
+      },
+      {
+        "name": "Strength",
+        "spriteId": 1235,
+        "value": 1
+      }
     ]
-}
+  },
+  {
+    "name": "Tier_Combat", // Mutations of the same "type" can just be represented as a different filter type
+    "uiType": "ordinal",
+    "options": {},
+    "values": []
+  },
+  {
+    "name": "Tier_League3", // See above re: mutations
+    "uiType": "ordinal",
+    "options": {},
+    "values": []
+  }
+]
 ```
