@@ -8,6 +8,12 @@ Purpose: To create schema in task-json-store that represent task type metadata a
     "name": "League III: Shattered Relics",
     "varbits": [123, 456, 789],
     "filters": ["Skill", "Tier_League3"],
+    "enabled": false
+  },
+  {
+    "name": "Combat Achievements",
+    "varbits": [987, 654, 321],
+    "filters": ["Skill", "Tier_Combat"],
     "enabled": true
   }
 ]
@@ -34,13 +40,13 @@ Purpose: To create schema in task-json-store that represent task type metadata a
     ]
   },
   {
-    "name": "Tier_Combat", // Mutations of the same "type" can just be represented as a different filter type
+    "name": "Tier_League3", // See above re: mutations
     "uiType": "button-panel",
     "options": {},
     "values": []
   },
   {
-    "name": "Tier_League3", // See above re: mutations
+    "name": "Tier_Combat", // Mutations of the same "type" can just be represented as a different filter type
     "uiType": "button-panel",
     "options": {},
     "values": []
