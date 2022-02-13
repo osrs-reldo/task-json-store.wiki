@@ -40,13 +40,13 @@ Purpose: To create schema in task-json-store that represent task type metadata a
     ]
   },
   {
-    "name": "Tier_League3", // See above re: mutations
+    "name": "Tier_League3", // Mutations of the same "type" can just be represented as a different filter type
     "uiType": "button-panel",
     "options": {},
     "values": []
   },
   {
-    "name": "Tier_Combat", // Mutations of the same "type" can just be represented as a different filter type
+    "name": "Tier_Combat", // See above re: mutations
     "uiType": "button-panel",
     "options": {},
     "values": []
