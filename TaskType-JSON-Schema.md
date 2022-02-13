@@ -19,7 +19,7 @@ Purpose: To create schema in task-json-store that represent task type metadata a
   {
     "name": "Skill",
     "uiType": "button-panel", // types TBD
-    "options": {}, // additional properties pertaining to rendering the 'type' control
+    "options": {}, // additional properties pertaining to the 'type' control render & behavior
     "values": [
       {
         "name": "Attack",
