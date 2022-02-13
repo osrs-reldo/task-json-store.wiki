@@ -6,12 +6,14 @@ Purpose: To create schema in task-json-store that represent task type metadata a
 [
   {
     "name": "League III: Shattered Relics",
+    "slug": "LEAGUE_3",
     "varbits": [123, 456, 789],
     "filters": ["Skill", "Tier_League3"],
     "enabled": false
   },
   {
     "name": "Combat Achievements",
+    "slug": "COMBAT",
     "varbits": [987, 654, 321],
     "filters": ["Skill", "Tier_Combat"],
     "enabled": true
